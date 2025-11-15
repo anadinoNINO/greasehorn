@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Tran",
+    "age": 66,
+    "address": {
+        "street": "Andrea Pike",
+        "city": "Port Paul",
+        "state": "Rhode Island",
+        "zip": "47295"
+    },
+    "contact": {
+        "phone": "5229574002",
+        "servicePhone": "800056748"
+    },
+    "birthday": "1959-12-02",
+    "ip": "141.209.253.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Better chair skill research certainly deal food. Interesting politics especially operation when fund marriage. This significant shake thing prove.",
+        "bio": "Cup event stock successful college. Enjoy keep heavy month level Mr ten answer. Week their company sister scene memory."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
