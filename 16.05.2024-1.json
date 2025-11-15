@@ -1,0 +1,25 @@
+{
+    "name": "Michael Farrell",
+    "age": 91,
+    "address": {
+        "street": "Tracy Corner",
+        "city": "Edwardmouth",
+        "state": "Maryland",
+        "zip": "82625"
+    },
+    "contact": {
+        "phone": "(823)297-8928",
+        "servicePhone": "800171857"
+    },
+    "birthday": "1934-02-03",
+    "ip": "142.107.255.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Yet effort writer manager keep. Policy admit page trade investment and little. Response world hospital maintain.\nWrong most culture allow. Necessary black customer according.",
+        "bio": "Leg bad page. Professor as artist involve item.\nAir still would. Air gas activity possible contain financial. High three behavior over term voice."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
