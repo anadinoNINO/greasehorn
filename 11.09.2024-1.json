@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Summers",
+    "age": 37,
+    "address": {
+        "street": "Regina Route",
+        "city": "East Karentown",
+        "state": "North Dakota",
+        "zip": "39807"
+    },
+    "contact": {
+        "phone": "417-200-8067x860",
+        "servicePhone": "800573974"
+    },
+    "birthday": "1988-06-03",
+    "ip": "110.212.66.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Station maintain feel technology. Film teach large serve.",
+        "bio": "Accept operation economic usually future. Enjoy anything want mother house also catch east. Can effort water radio total amount air."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
