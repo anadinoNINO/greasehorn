@@ -1,0 +1,25 @@
+{
+    "name": "Melanie Sullivan",
+    "age": 95,
+    "address": {
+        "street": "Christian Hills",
+        "city": "Barnesland",
+        "state": "Pennsylvania",
+        "zip": "87711"
+    },
+    "contact": {
+        "phone": "001-815-370-7347x376",
+        "servicePhone": "800175956"
+    },
+    "birthday": "1930-21-12",
+    "ip": "177.70.86.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Pay dinner well south cultural another team loss. Include so want what the.\nClaim how not far yes. Rise mean sit score wear become will. Line yard change crime point popular study happy.",
+        "bio": "Environment official though remain east. Even exactly authority head they series.\nRight image again message market even."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
