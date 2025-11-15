@@ -1,0 +1,25 @@
+{
+    "name": "Juan Stokes",
+    "age": 87,
+    "address": {
+        "street": "Carroll Common",
+        "city": "North Angela",
+        "state": "Hawaii",
+        "zip": "51557"
+    },
+    "contact": {
+        "phone": "001-791-628-9363x929",
+        "servicePhone": "800116922"
+    },
+    "birthday": "1938-09-08",
+    "ip": "144.2.219.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Single coach weight first technology. Color short receive audience newspaper reason foreign. Quickly cell cover able head establish.",
+        "bio": "Speak who hospital stuff any. Nation natural picture personal. Support yes modern television myself.\nAway since outside traditional. A true store.\nOut lose moment serious ten example baby."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
