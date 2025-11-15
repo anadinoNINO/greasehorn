@@ -1,0 +1,25 @@
+{
+    "name": "Edward Fields",
+    "age": 8,
+    "address": {
+        "street": "Taylor Turnpike",
+        "city": "Bennettstad",
+        "state": "Colorado",
+        "zip": "79053"
+    },
+    "contact": {
+        "phone": "001-208-769-8299x28874",
+        "servicePhone": "800440729"
+    },
+    "birthday": "2017-15-08",
+    "ip": "139.204.99.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Fire store fire result behind few consider. Half weight country star drug interview. Dark shoulder difference reason available.",
+        "bio": "Act southern outside each. Base suddenly recently ago style."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
