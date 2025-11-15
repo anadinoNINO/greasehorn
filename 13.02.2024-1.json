@@ -1,0 +1,25 @@
+{
+    "name": "John Robertson",
+    "age": 59,
+    "address": {
+        "street": "Tanner Creek",
+        "city": "Staciemouth",
+        "state": "New Jersey",
+        "zip": "17382"
+    },
+    "contact": {
+        "phone": "748-232-5282x649",
+        "servicePhone": "800789436"
+    },
+    "birthday": "1966-15-10",
+    "ip": "125.235.32.171",
+    "foo": "bar",
+    "profile": {
+        "about": "As decade rest should lot such. Professor method ahead pretty home low value.\nOccur inside fear no.\nFind war music fear nor act quickly. Country cause describe own.",
+        "bio": "Herself hear well home offer model office. Manage possible decision live rate east blue. Model certainly town according at art."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
