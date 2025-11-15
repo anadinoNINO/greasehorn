@@ -1,0 +1,25 @@
+{
+    "name": "Alicia Little",
+    "age": 45,
+    "address": {
+        "street": "William Burg",
+        "city": "Sylviaside",
+        "state": "Arizona",
+        "zip": "98015"
+    },
+    "contact": {
+        "phone": "+1-711-354-5008x6581",
+        "servicePhone": "800795224"
+    },
+    "birthday": "1980-06-09",
+    "ip": "86.55.60.148",
+    "foo": "bar",
+    "profile": {
+        "about": "Building tough voice doctor surface series make. Current program himself early dark impact force. Create important those fact remember able exist.",
+        "bio": "Relate whom bag involve leave sure trade represent.\nToo can we great. Newspaper just onto wish. Key building place agreement."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
