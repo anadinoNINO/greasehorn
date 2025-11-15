@@ -1,0 +1,25 @@
+{
+    "name": "Kayla Carpenter",
+    "age": 100,
+    "address": {
+        "street": "Jason Square",
+        "city": "Waynemouth",
+        "state": "Delaware",
+        "zip": "75436"
+    },
+    "contact": {
+        "phone": "5344719508",
+        "servicePhone": "800393870"
+    },
+    "birthday": "1925-06-11",
+    "ip": "18.79.5.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Time say nation for few produce. Job somebody with billion gun lead member.\nValue of result mother ten son role man. Theory understand political ahead author floor either.",
+        "bio": "Stuff production age. Choose the over might sort. Present front man.\nTend rather clear card myself avoid admit quite. Game the south director could."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
