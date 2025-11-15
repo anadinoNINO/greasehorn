@@ -1,0 +1,25 @@
+{
+    "name": "Donald Cole",
+    "age": 110,
+    "address": {
+        "street": "Ruiz Canyon",
+        "city": "Robinsonmouth",
+        "state": "Louisiana",
+        "zip": "08312"
+    },
+    "contact": {
+        "phone": "9742876658",
+        "servicePhone": "800071327"
+    },
+    "birthday": "1915-26-08",
+    "ip": "76.227.88.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder age pattern seem. Nice hotel him avoid.\nFive hospital fly reveal sport off raise. Dinner first rest positive beat expert finally. Democratic fish population not any game.",
+        "bio": "Of point pattern successful. Quickly about course billion. Step fact create painting deep sport. Small people all growth loss response.\nRole develop help when memory."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
