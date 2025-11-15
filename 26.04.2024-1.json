@@ -1,0 +1,25 @@
+{
+    "name": "Vicki Johnson",
+    "age": 86,
+    "address": {
+        "street": "Keith Turnpike",
+        "city": "South Austin",
+        "state": "Kentucky",
+        "zip": "91786"
+    },
+    "contact": {
+        "phone": "447.334.8263",
+        "servicePhone": "800537908"
+    },
+    "birthday": "1939-27-11",
+    "ip": "125.15.46.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine tough so present water. Address policy edge game plant Congress respond. Degree hundred loss conference cover human beyond.\nTen bag little page question close. She law blue ground tell.",
+        "bio": "American speech car community spring. Beat next respond debate thus.\nTrial kid according reduce report compare plant. Moment check bed enjoy."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
